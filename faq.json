@@ -1,0 +1,22 @@
+[
+  {"question": "What is AI?", "answer": "AI means Artificial Intelligence, where machines can perform tasks that require human intelligence."},
+  {"question": "What is machine learning?", "answer": "Machine learning is a subset of AI that allows systems to learn from data."},
+  {"question": "What is deep learning?", "answer": "Deep learning is a type of machine learning that uses neural networks."},
+  {"question": "What is Python?", "answer": "Python is a high-level programming language used for many applications."},
+  {"question": "Who created Python?", "answer": "Python was created by Guido van Rossum."},
+  {"question": "What is NLP?", "answer": "NLP stands for Natural Language Processing, which helps computers understand human language."},
+  {"question": "What is a chatbot?", "answer": "A chatbot is a program that can simulate conversation with users."},
+  {"question": "What is data science?", "answer": "Data science involves extracting insights from data using scientific methods."},
+  {"question": "What is an algorithm?", "answer": "An algorithm is a set of steps to solve a problem."},
+  {"question": "What is cloud computing?", "answer": "Cloud computing is the delivery of computing services over the internet."},
+  {"question": "What is HTML?", "answer": "HTML is the standard language used to create web pages."},
+  {"question": "What is CSS?", "answer": "CSS is used to style and design web pages."},
+  {"question": "What is JavaScript?", "answer": "JavaScript is a programming language used to make web pages interactive."},
+  {"question": "What is a database?", "answer": "A database is a system used to store and manage data."},
+  {"question": "What is SQL?", "answer": "SQL is a language used to manage and query databases."},
+  {"question": "What is Git?", "answer": "Git is a version control system used to track code changes."},
+  {"question": "What is GitHub?", "answer": "GitHub is a platform to store and share code using Git."},
+  {"question": "What is an API?", "answer": "An API allows different software applications to communicate with each other."},
+  {"question": "What is a web server?", "answer": "A web server is a system that delivers web pages to users."},
+  {"question": "What is Flask?", "answer": "Flask is a lightweight Python web framework used to build web applications."}
+]
